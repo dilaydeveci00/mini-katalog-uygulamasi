@@ -86,7 +86,7 @@ mini_katalog_uygulamasi/
 
 1. **Projeyi bilgisayarınıza klonlayın:**
    ```bash
-   git clone https://github.com/<kullanici-adiniz>/mini-katalog-uygulamasi.git
+   git clone https://github.com/dilaydeveci00/mini-katalog-uygulamasi.git
    cd mini-katalog-uygulamasi
    ```
 
