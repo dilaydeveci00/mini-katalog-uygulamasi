@@ -1,0 +1,105 @@
+{
+  "status": "success",
+  "meta": {
+    "title": "Mini Katalog Yerel Yedek Verisi",
+    "description": "Çevrimdışı veya API erişim sorunu durumlarında kullanılan Türkçe yerel ürün verisi."
+  },
+  "data": [
+    {
+      "id": 1,
+      "urunAdi": "iPhone 15 Pro",
+      "kisaAciklama": "Titanyum kasa. Çok güçlü. Çok hafif. Çok Pro.",
+      "urunAciklamasi": "iPhone 15 Pro, uzay sınıfı titanyum tasarımıyla hem daha hafif hem de son derece dayanıklıdır. Yeni nesil A17 Pro işlemcisi, özelleştirilebilir Eylem Düğmesi ve 48 MP ana kamera sistemi ile profesyonel çekimler sunar.",
+      "urunFiyati": 69999,
+      "paraBirimi": "TRY",
+      "urunResmi": "https://wantapi.com/assets/images/iphone.png",
+      "kategori": "Telefonlar",
+      "stokDurumu": true,
+      "ozellikler": {
+        "İşlemci": "A17 Pro",
+        "Malzeme": "Titanyum",
+        "Kamera": "48 MP Ana"
+      }
+    },
+    {
+      "id": 6,
+      "urunAdi": "MacBook Pro 16\"",
+      "kisaAciklama": "Zirve performans. Profesyoneller için tasarlandı.",
+      "urunAciklamasi": "Geniş Liquid Retina XDR ekranı, 22 saate varan pil ömrü ve güçlü M3 Max işlemci mimarisi ile yazılım geliştirme ve tasarım işleri için idealdir.",
+      "urunFiyati": 114999,
+      "paraBirimi": "TRY",
+      "urunResmi": "https://wantapi.com/assets/images/macbook.png",
+      "kategori": "Bilgisayarlar",
+      "stokDurumu": true,
+      "ozellikler": {
+        "İşlemci": "M3 Max",
+        "Ekran": "Liquid Retina XDR",
+        "Pil": "22 Saat"
+      }
+    },
+    {
+      "id": 12,
+      "urunAdi": "iPad Air",
+      "kisaAciklama": "Hafif, renkli ve her iş için yüksek performanslı.",
+      "urunAciklamasi": "Güçlü M1 işlemcisi, 10.9 inç Liquid Retina ekranı ve 5G bağlantı desteği ile günlük çalışma ve eğlence için dengeli bir tablet deneyimi sunar.",
+      "urunFiyati": 27999,
+      "paraBirimi": "TRY",
+      "urunResmi": "https://wantapi.com/assets/images/ipad_air.png",
+      "kategori": "Tabletler",
+      "stokDurumu": true,
+      "ozellikler": {
+        "İşlemci": "M1",
+        "Ekran": "10.9 inç",
+        "Bağlantı": "5G"
+      }
+    },
+    {
+      "id": 14,
+      "urunAdi": "Apple Watch Ultra 2",
+      "kisaAciklama": "Zorlu koşullar için dayanıklı titanyum akıllı saat.",
+      "urunAciklamasi": "Havacılık sınıfı titanyum kasası, 3000 nit ultra parlak ekranı ve çift frekanslı hassas GPS teknolojisiyle spor ve günlük kullanım için geliştirilmiştir.",
+      "urunFiyati": 42999,
+      "paraBirimi": "TRY",
+      "urunResmi": "https://wantapi.com/assets/images/watch.png",
+      "kategori": "Giyilebilir",
+      "stokDurumu": true,
+      "ozellikler": {
+        "Kasa": "Titanyum",
+        "Parlaklık": "3000 Nit",
+        "GPS": "Çift Frekanslı"
+      }
+    },
+    {
+      "id": 17,
+      "urunAdi": "AirPods Pro (2. Nesil)",
+      "kisaAciklama": "Uyarlanabilir ses ve güçlü gürültü engelleme.",
+      "urunAciklamasi": "H2 ses çipi ile dış ortam gürültüsünü etkili biçimde azaltır ve uzamsal ses desteğiyle her ortamda temiz bir dinleme deneyimi sağlar.",
+      "urunFiyati": 10999,
+      "paraBirimi": "TRY",
+      "urunResmi": "https://wantapi.com/assets/images/airpods.png",
+      "kategori": "Ses Sistemleri",
+      "stokDurumu": true,
+      "ozellikler": {
+        "İşlemci": "H2 Çip",
+        "Ses": "Uzamsal Ses",
+        "Kutu": "USB-C Şarj"
+      }
+    },
+    {
+      "id": 20,
+      "urunAdi": "HomePod Mini",
+      "kisaAciklama": "Kompakt boyut, 360 derece etkileyici ses.",
+      "urunAciklamasi": "Küçük boyutuna rağmen tüm odayı dolduran 360 derece ses performansı ve akıllı ev kontrol özellikleri ile pratik bir akıllı hoparlördür.",
+      "urunFiyati": 4999,
+      "paraBirimi": "TRY",
+      "urunResmi": "https://wantapi.com/assets/images/homepod_mini.png",
+      "kategori": "Ses Sistemleri",
+      "stokDurumu": true,
+      "ozellikler": {
+        "Boyut": "8.4 cm",
+        "Ses": "360 Derece",
+        "Renkler": "5 Renk"
+      }
+    }
+  ]
+}
